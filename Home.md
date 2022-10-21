@@ -4,7 +4,14 @@
 ## Using Swift Package
 
 
-The shared code is published as a Swift Package (using the [KMMBridge](https://touchlab.github.io/KMMBridge/intro) tool).  Note that this uses https://github.com/rickclephas/KMP-NativeCoroutines library and right now Swift Package for this needs to be also manually added in XCode.
+The shared code is published as a Swift Package (using the [KMMBridge](https://touchlab.github.io/KMMBridge/intro) tool).  To use just go to File/Add Package in XCode and enter https://github.com/joreilly/Confetti (as shown below)
+
+<img width="1071" alt="Screenshot 2022-10-21 at 16 27 05" src="https://user-images.githubusercontent.com/6302/197241387-025995b4-74a3-45e6-b097-241493494e19.png">
+
+
+
+
+Note that this uses https://github.com/rickclephas/KMP-NativeCoroutines library and right now Swift Package for this needs to be also manually added in XCode.
 
 
 ### Example SwiftUI code
