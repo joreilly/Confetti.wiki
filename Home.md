@@ -28,7 +28,10 @@ struct ContentView: View {
     
     var body: some View {
         List(sessions, id: \.id) { session in
-            Text(session.title)
+            VStack(alignment: .leading) {
+                Text(session.title).bold()
+                Text(session.room?.name ?? "")
+            }
         }
         .task {
             await observeSessions()
